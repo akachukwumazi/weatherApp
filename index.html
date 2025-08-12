@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+ <link rel="icon" href="https://openweathermap.org/themes/openweathermap/assets/vendor/owm/img/icons/logo_32x32.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen flex-col">
+    <h1 class="text-2xl font-bold mb-2">Weather App</h1>
+    <div class="flex flex-col p-4 flex w-full h-full lg:flex-row lg:gap-4 gap-2">
+        <div class="flex-[1_1_40%] w-full h-full">
+            <span class="flex flex-col shadow-lg p-4 bg-white rounded-lg w-full" id="weather-container">
+               
+            </span>
+        </div>
+        
+        <div class="flex-[1_1_60%] w-full  h-full">
+            <form id="weather-form" class="h-full">
+                <input type="text" id="city" placeholder="Enter city name" class="border p-2 w-full outline-none text-zinc-500">
+                <button type="submit" class="bg-blue-500 text-white p-2 mt-2 rounded font-bold text-sm active:scale-[.98] hover:bg-opacity-90 transition-all duration-300 " id="submit">Get Weather</button>
+                <div class="flex flex-col w-full py-4 px-4 shadow-lg bg-white rounded-lg mt-2" id="WeatherDisplay"></div>
+            </form>
+        </div>
+    </div>
+    <div id="modal" class="h-screen w-full fixed bg-gray-900 top-0 left-0 flex items-center justify-center transition-all duration-900 ease-in-out gap-4">
+            <div class="w-16 h-16 rounded-full border-4 border-blue-500 border-t-transparent border-b-transparent animate-spin"></div>
+            <div class="text-white text-lg font-bold">Loading...</div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
